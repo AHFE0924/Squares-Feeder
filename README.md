@@ -7,9 +7,9 @@ This is used to pull latest code from the Squares in Squares competition in Kagg
 - `scrapescrapescrape.py` – the harvester; GitHub Actions runs it every 2 hours. It reads every
   notebook of the competition (all pages) and related Kaggle datasets, downloads only their CSV
   outputs, and skips anything unchanged since the last run (`harvest_manifest.json`; a full
-  re-download once a week or with `--full`). Every run
-  (`.github/workflows/feed.yml`). `python scrapescrapescrape.py --merge-only --extra file.csv`
-  merges local files without touching Kaggle.
+  re-download once a week or with `--full`). The schedule is in `.github/workflows/feed.yml`.
+  `python scrapescrapescrape.py --merge-only --extra file.csv` merges local files without
+  touching Kaggle.
 - `kaggle_live_sync.py` – call this from the Kaggle optimizer notebook instead of pushing
   `latest_public.csv` to main. Each of the three shard notebooks force-pushes one commit to its own
   branch (`live-1`, `live-2`, `live-3`), at most every 30 minutes, so the repo stops growing by 28 MB
