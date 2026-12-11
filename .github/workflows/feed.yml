@@ -2,7 +2,7 @@ name: Auto-Scrape Kaggle Public Packings
 
 on:
   schedule:
-    - cron: '0 */4 * * *'
+    - cron: '17 */2 * * *'      # every 2 hours; :17 because GitHub drops many runs queued at :00
   workflow_dispatch:
 
 permissions:
@@ -16,7 +16,7 @@ concurrency:
 jobs:
   update-csv:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 240         # the weekly full harvest re-downloads every notebook
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
@@ -52,15 +52,18 @@ jobs:
           git config user.name "GitHub Actions Bot"
           git config user.email "actions@github.com"
           for attempt in 1 2 3 4 5; do
-            git add latest_public.csv
+            git add latest_public.csv sources.tsv harvest_manifest.json
             if git diff --cached --quiet; then echo "No new changes to commit"; exit 0; fi
             git commit -q -m "Auto-update latest_public.csv"
             if git push; then exit 0; fi
             echo "Push rejected (attempt $attempt): main moved, re-merging on top of it"
             cp latest_public.csv "$RUNNER_TEMP/ours.csv"
+            cp sources.tsv "$RUNNER_TEMP/ours_sources.tsv"
+            cp harvest_manifest.json "$RUNNER_TEMP/manifest.json"
             git fetch origin main
             git reset -q --hard FETCH_HEAD
-            python scrapescrapescrape.py --merge-only --extra "$RUNNER_TEMP/ours.csv"
+            cp "$RUNNER_TEMP/manifest.json" harvest_manifest.json
+            python scrapescrapescrape.py --merge-only --extra "$RUNNER_TEMP/ours.csv" --extra-sources "$RUNNER_TEMP/ours_sources.tsv"
           done
           echo "Gave up after 5 attempts"; exit 1
 
