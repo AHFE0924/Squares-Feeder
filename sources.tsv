@@ -127,7 +127,7 @@ n	L	kind	source	license	since
 126	11.742640688193575	earlier	earlier run	see history	
 127	11.798204265458377	kernel	avazaku/squares-in-squares-contact-residual-search	Apache 2.0 (Kaggle notebook default)	2026-12-16
 128	11.825091969296237	earlier	earlier run	see history	
-129	11.870013851492386	earlier	earlier run	see history	
+129	11.870013851492395	earlier	earlier run	see history	
 130	11.902430647072272	earlier	earlier run	see history	
 131	11.949659589130889	earlier	earlier run	see history	
 132	11.97604838470107	earlier	earlier run	see history	
@@ -209,7 +209,7 @@ n	L	kind	source	license	since
 208	14.924518773421855	earlier	earlier run	see history	
 209	14.941322442653451	earlier	earlier run	see history	
 210	14.971210633842166	kernel	alexchilton/fault-line-dp-basin-hopping-lb-22-2620	Apache 2.0 (Kaggle notebook default)	2026-12-14
-211	14.99326968579338	dataset	cosmorin/squares-in-squares-database	Attribution 4.0 International (CC BY 4.0)	2026-12-20
+211	14.993269685793386	dataset	cosmorin/squares-in-squares-database	Attribution 4.0 International (CC BY 4.0)	2026-12-20
 212	15.000000001400037	earlier	earlier run	see history	
 213	15.000000001400007	earlier	earlier run	see history	
 214	15.000000001400037	earlier	earlier run	see history	
@@ -231,17 +231,17 @@ n	L	kind	source	license	since
 230	15.68292683073669	earlier	earlier run	see history	
 231	15.707106782657327	earlier	earlier run	see history	
 232	15.758852776738891	kernel	avazaku/squares-in-squares-contact-residual-search	Apache 2.0 (Kaggle notebook default)	2026-12-16
-233	15.778174594532173	earlier	earlier run	see history	
+233	15.778174594532192	earlier	earlier run	see history	
 234	15.804554978962255	earlier	earlier run	see history	
 235	15.826605634911303	earlier	earlier run	see history	
 236	15.861934392093598	earlier	earlier run	see history	
 237	15.893805582058569	earlier	earlier run	see history	
-238	15.924106786813987	earlier	earlier run	see history	
-239	15.948443328795396	earlier	earlier run	see history	
+238	15.923852495681194	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
+239	15.946326239665778	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 240	15.964593589033157	earlier	earlier run	see history	
 241	15.987117096649	earlier	earlier run	see history	
 242	16.00000000150004	earlier	earlier run	see history	
-243	16.000000001502883	earlier	earlier run	see history	
+243	16.00000000150292	earlier	earlier run	see history	
 244	16.00000000150004	earlier	earlier run	see history	
 245	16.00000000150004	earlier	earlier run	see history	
 246	16.000000001500005	earlier	earlier run	see history	
@@ -262,20 +262,20 @@ n	L	kind	source	license	since
 261	16.671025214357734	earlier	earlier run	see history	
 262	16.698115020269277	earlier	earlier run	see history	
 263	16.724372710681184	earlier	earlier run	see history	
-264	16.770288529292227	kernel	alexchilton/fault-line-dp-basin-hopping-lb-22-2620	Apache 2.0 (Kaggle notebook default)	2026-12-14
+264	16.76861309873811	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
 265	16.778174594629924	earlier	earlier run	see history	
 266	16.822244556112697	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2027-01-02
 267	16.838815271532255	earlier	earlier run	see history	
 268	16.87001385199152	earlier	earlier run	see history	
 269	16.889730075181333	earlier	earlier run	see history	
-270	16.927314217944527	earlier	earlier run	see history	
-271	16.945502782039853	kernel	avazaku/squares-in-squares-contact-residual-search	Apache 2.0 (Kaggle notebook default)	2026-12-16
-272	16.965501177426816	earlier	earlier run	see history	
+270	16.926919634712842	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
+271	16.943123908394213	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
+272	16.96426802357447	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 273	16.978119365027943	earlier	earlier run	see history	
 274	17.000000001600043	earlier	earlier run	see history	
 275	17.000000001600043	earlier	earlier run	see history	
 276	17.000000001600043	earlier	earlier run	see history	
-277	17.000000001602956	earlier	earlier run	see history	
+277	17.00000000160299	earlier	earlier run	see history	
 278	17.000000001600043	earlier	earlier run	see history	
 279	17.000000001600007	earlier	earlier run	see history	
 280	17.000000001600043	earlier	earlier run	see history	
@@ -301,10 +301,10 @@ n	L	kind	source	license	since
 300	17.82412339016105	earlier	earlier run	see history	
 301	17.84666719452825	earlier	earlier run	see history	
 302	17.870013852091517	earlier	earlier run	see history	
-303	17.895926159895687	kernel	alexchilton/fault-line-dp-basin-hopping-lb-22-2620	Apache 2.0 (Kaggle notebook default)	2026-12-31
+303	17.895926159895705	kernel	alexchilton/fault-line-dp-basin-hopping-lb-22-2620	Apache 2.0 (Kaggle notebook default)	2026-12-31
 304	17.918005474517813	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-24
-305	17.94575584043624	earlier	earlier run	see history	
-306	17.962897895238413	kernel	avazaku/squares-in-squares-contact-residual-search	Apache 2.0 (Kaggle notebook default)	2026-12-16
+305	17.9420113139999	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
+306	17.96102028206299	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
 307	17.979230962081992	earlier	earlier run	see history	
 308	17.993248958523342	kernel	avazaku/squares-in-squares-contact-residual-search	Apache 2.0 (Kaggle notebook default)	2026-12-16
 309	18.000000001700087	earlier	earlier run	see history	
@@ -331,103 +331,103 @@ n	L	kind	source	license	since
 330	18.68379533924156	kernel	akibshaikh07/squares-in-squares-22-060513-contact-search	Apache 2.0 (Kaggle notebook default)	2026-12-21
 331	18.707106782957275	earlier	earlier run	see history	
 332	18.731707318846535	earlier	earlier run	see history	
-333	18.760014154762466	earlier	earlier run	see history	
-334	18.784042344437765	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-24
+333	18.760014154762494	earlier	earlier run	see history	
+334	18.78404234443778	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-24
 335	18.794815921874687	earlier	earlier run	see history	
 336	18.82359787074567	earlier	earlier run	see history	
 337	18.85372898314853	earlier	earlier run	see history	
-338	18.874137063725094	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-27
-339	18.897380022471566	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-31
+338	18.8730198073086	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
+339	18.895130765496734	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 340	18.916493776337514	earlier	earlier run	see history	
 341	18.93643554584527	kernel	jazivxt/boxed-in-sub	Apache 2.0 (Kaggle notebook default)	2026-12-26
 342	18.962240683939726	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-26
 343	18.97335274411325	kernel	avazaku/squares-in-squares-contact-residual-search	Apache 2.0 (Kaggle notebook default)	2026-12-16
 344	18.99073403621925	earlier	earlier run	see history	
-345	19.000000001803564	earlier	earlier run	see history	
+345	19.000000001803603	earlier	earlier run	see history	
 346	19.00000000180009	earlier	earlier run	see history	
-347	19.000000001803564	earlier	earlier run	see history	
+347	19.000000001803606	earlier	earlier run	see history	
 348	19.00000000180009	earlier	earlier run	see history	
 349	19.00000000180009	earlier	earlier run	see history	
 350	19.00000000180009	earlier	earlier run	see history	
 351	19.000000001800093	earlier	earlier run	see history	
-352	19.000000001803564	earlier	earlier run	see history	
-353	19.000000001803564	earlier	earlier run	see history	
+352	19.000000001803606	earlier	earlier run	see history	
+353	19.000000001803606	earlier	earlier run	see history	
 354	19.00000000180009	earlier	earlier run	see history	
 355	19.00000000180009	earlier	earlier run	see history	
 356	19.00000000180009	earlier	earlier run	see history	
 357	19.00000000180009	earlier	earlier run	see history	
-358	19.000000001803564	earlier	earlier run	see history	
-359	19.000000001803564	earlier	earlier run	see history	
+358	19.000000001803606	earlier	earlier run	see history	
+359	19.000000001803606	earlier	earlier run	see history	
 360	19.00000000180009	earlier	earlier run	see history	
 361	19.000000001800046	earlier	earlier run	see history	
-362	19.533036125534494	kernel	jonathan1506/183-top-4-8-22-04170-fault-dp-fq-stretch	Apache 2.0 (Kaggle notebook default)	2026-12-31
-363	19.53553390778783	earlier	earlier run	see history	
+362	19.532890492717396	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+363	19.535533907787844	earlier	earlier run	see history	
 364	19.571428573285832	earlier	earlier run	see history	
 365	19.598824300741732	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-22
 366	19.643730928798583	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-31
 367	19.66754742252757	earlier	earlier run	see history	
 368	19.692388157294506	earlier	earlier run	see history	
 369	19.707106783057412	earlier	earlier run	see history	
-370	19.75281011739149	kernel	avazaku/977-squares-the-cost-of-fixing-overlaps	Apache 2.0 (Kaggle notebook default)	2026-12-26
+370	19.750075711634665	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 371	19.769055748845428	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-30
-372	19.789000109643613	earlier	earlier run	see history	
+372	19.788786526557963	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
 373	19.80001993259953	kernel	avazaku/squares-in-squares-contact-residual-search	Apache 2.0 (Kaggle notebook default)	2026-12-17
 374	19.825475476454642	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-22
-375	19.855538071767743	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-22
+375	19.855512789776515	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
 376	19.870195080741446	earlier	earlier run	see history	
-377	19.89501144818754	kernel	akibshaikh07/squares-in-squares-22-064597-contact-search	Apache 2.0 (Kaggle notebook default)	2026-12-20
-378	19.91920597459815	kernel	alexchilton/squares-101-the-starter-kit-38-700-downloads	Apache 2.0 (Kaggle notebook default)	2026-12-27
+377	19.89407524086515	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+378	19.91635995540652	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
 379	19.92931228311024	earlier	earlier run	see history	
 380	19.956281030567915	kernel	akibshaikh07/squares-in-squares-22-0644390-contact-search	Apache 2.0 (Kaggle notebook default)	2026-12-20
-381	19.97401772840239	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-22
+381	19.97376356458241	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
 382	19.983294044659218	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-22
-383	20.000000001903757	earlier	earlier run	see history	
-384	20.00000000190376	earlier	earlier run	see history	
+383	20.0000000019038	earlier	earlier run	see history	
+384	20.000000001903803	earlier	earlier run	see history	
 385	20.000000001900094	earlier	earlier run	see history	
-386	20.000000001903757	earlier	earlier run	see history	
-387	20.00000000190376	earlier	earlier run	see history	
+386	20.0000000019038	earlier	earlier run	see history	
+387	20.000000001903803	earlier	earlier run	see history	
 388	20.000000001900048	earlier	earlier run	see history	
 389	20.00000000190005	earlier	earlier run	see history	
-390	20.00000000190376	earlier	earlier run	see history	
+390	20.000000001903803	earlier	earlier run	see history	
 391	20.000000001900055	earlier	earlier run	see history	
-392	20.00000000190376	earlier	earlier run	see history	
+392	20.000000001903803	earlier	earlier run	see history	
 393	20.000000001900055	earlier	earlier run	see history	
-394	20.00000000190376	earlier	earlier run	see history	
+394	20.000000001903803	earlier	earlier run	see history	
 395	20.000000001900098	earlier	earlier run	see history	
-396	20.000000001903764	earlier	earlier run	see history	
-397	20.00000000190376	earlier	earlier run	see history	
+396	20.000000001903807	earlier	earlier run	see history	
+397	20.000000001903803	earlier	earlier run	see history	
 398	20.000000001900055	earlier	earlier run	see history	
 399	20.000000001900048	earlier	earlier run	see history	
 400	20.000000001900048	earlier	earlier run	see history	
-401	20.532231475866634	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-24
+401	20.52613533588903	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
 402	20.535533907886418	earlier	earlier run	see history	
 403	20.56493573222867	earlier	earlier run	see history	
 404	20.59137814745744	earlier	earlier run	see history	
-405	20.63044222164593	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2027-01-02
+405	20.63016790255019	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 406	20.656854251458142	earlier	earlier run	see history	
 407	20.69097286622258	kernel	akibshaikh07/squares-in-squares-1-000-boxes-pictures-first	Apache 2.0 (Kaggle notebook default)	2026-12-31
 408	20.707106783157496	earlier	earlier run	see history	
 409	20.73805720869433	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-25
-410	20.76271259445507	earlier	earlier run	see history	
-411	20.774169873328532	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-27
+410	20.757176942321735	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+411	20.773594994063735	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
 412	20.79311196094835	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-27
-413	20.81340657694952	kernel	alexchilton/squares-101-the-starter-kit-38-700-downloads	Apache 2.0 (Kaggle notebook default)	2026-12-27
+413	20.813390560787084	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
 414	20.83186543029801	kernel	seddiktrk/squares-in-squares-best-packings	Apache 2.0 (Kaggle notebook default)	2026-12-25
 415	20.85460412422243	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-22
-416	20.873978212098077	earlier	earlier run	see history	
-417	20.893937589956884	kernel	avazaku/square-packing-when-the-first-lp-step-fails	Apache 2.0 (Kaggle notebook default)	2026-12-24
-418	20.91396099289578	earlier	earlier run	see history	
+416	20.870828229134432	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
+417	20.890084829511665	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+418	20.91392250962427	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 419	20.931877511910535	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-25
-420	20.956277870075105	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-19
+420	20.952975935038975	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
 421	20.96715402294378	kernel	avazaku/squares-in-squares-contact-residual-search	Apache 2.0 (Kaggle notebook default)	2026-12-16
-422	20.98189218165639	earlier	earlier run	see history	
+422	20.9813950391749	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
 423	20.993713392955517	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-18
-424	21.000000002003762	earlier	earlier run	see history	
-425	21.000000002003766	earlier	earlier run	see history	
-426	21.000000002003762	earlier	earlier run	see history	
+424	21.000000002003805	earlier	earlier run	see history	
+425	21.00000000200381	earlier	earlier run	see history	
+426	21.000000002003805	earlier	earlier run	see history	
 427	21.000000002000057	earlier	earlier run	see history	
 428	21.000000002000093	earlier	earlier run	see history	
-429	21.000000002003762	earlier	earlier run	see history	
+429	21.000000002003805	earlier	earlier run	see history	
 430	21.0000000020001	earlier	earlier run	see history	
 431	21.000000002000057	earlier	earlier run	see history	
 432	21.000000002000093	earlier	earlier run	see history	
@@ -436,300 +436,300 @@ n	L	kind	source	license	since
 435	21.000000002000093	earlier	earlier run	see history	
 436	21.000000002000093	earlier	earlier run	see history	
 437	21.000000002000093	earlier	earlier run	see history	
-438	21.000000002003762	earlier	earlier run	see history	
+438	21.000000002003805	earlier	earlier run	see history	
 439	21.000000002000093	earlier	earlier run	see history	
 440	21.000000002000093	earlier	earlier run	see history	
 441	21.00000000200005	earlier	earlier run	see history	
-442	21.52311651898868	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-23
+442	21.522922941664376	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 443	21.535533907986466	earlier	earlier run	see history	
 444	21.564693169806144	earlier	earlier run	see history	
 445	21.590016441289283	earlier	earlier run	see history	
 446	21.62306521412316	earlier	earlier run	see history	
 447	21.646852360103313	earlier	earlier run	see history	
 448	21.68107773426381	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2027-01-02
-449	21.703009813372073	kernel	goodpjw2008/squares-in-squares-hopper-records-lb-22-04030	Apache 2.0 (Kaggle notebook default)	2027-01-02
+449	21.700524431697772	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
 450	21.724372711180898	earlier	earlier run	see history	
-451	21.747503351649137	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2027-01-02
+451	21.747460722512614	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 452	21.763237115627582	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-22
-453	21.777981502891038	earlier	earlier run	see history	
-454	21.793807756276834	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-22
-455	21.816451357703137	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-23
+453	21.777981502891066	earlier	earlier run	see history	
+454	21.79349551817802	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
+455	21.813047628562025	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
 456	21.83421758897994	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-23
 457	21.854274406658178	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-26
-458	21.875347821330088	kernel	alexchilton/squares-101-the-starter-kit-35-800-downloads	Apache 2.0 (Kaggle notebook default)	2026-12-23
-459	21.894734766158024	kernel	jazivxt/boxed-in-sub	Apache 2.0 (Kaggle notebook default)	2027-01-01
+458	21.873522964807556	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+459	21.892064066455845	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
 460	21.911600048249547	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-28
 461	21.927120790398444	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-25
-462	21.945792129463477	kernel	avazaku/square-packing-when-the-first-lp-step-fails	Apache 2.0 (Kaggle notebook default)	2026-12-24
-463	21.967982468552083	earlier	earlier run	see history	
+462	21.944431097655375	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+463	21.965909013575434	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 464	21.976800838295652	kernel	akibshaikh07/squares-in-squares-22-054466-contact-search	Apache 2.0 (Kaggle notebook default)	2026-12-23
 465	21.990520579018764	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-27
-466	22.000000002103366	earlier	earlier run	see history	
-467	22.00000000210337	earlier	earlier run	see history	
+466	22.000000002103413	earlier	earlier run	see history	
+467	22.000000002103416	earlier	earlier run	see history	
 468	22.000000002100105	earlier	earlier run	see history	
-469	22.000000002103363	earlier	earlier run	see history	
-470	22.00000000210337	earlier	earlier run	see history	
+469	22.000000002103413	earlier	earlier run	see history	
+470	22.000000002103416	earlier	earlier run	see history	
 471	22.0000000021001	earlier	earlier run	see history	
 472	22.00000000210005	earlier	earlier run	see history	
 473	22.0000000021001	earlier	earlier run	see history	
 474	22.00000000210006	earlier	earlier run	see history	
-475	22.00000000210294	earlier	earlier run	see history	
-476	22.000000002102944	earlier	earlier run	see history	
+475	22.000000002102986	earlier	earlier run	see history	
+476	22.000000002102986	earlier	earlier run	see history	
 477	22.00000000210006	earlier	earlier run	see history	
-478	22.00000000210294	earlier	earlier run	see history	
-479	22.000000002102944	earlier	earlier run	see history	
+478	22.000000002102986	earlier	earlier run	see history	
+479	22.000000002102986	earlier	earlier run	see history	
 480	22.00000000210006	earlier	earlier run	see history	
-481	22.000000002102944	earlier	earlier run	see history	
-482	22.00000000210294	earlier	earlier run	see history	
+481	22.000000002102986	earlier	earlier run	see history	
+482	22.000000002102986	earlier	earlier run	see history	
 483	22.00000000210005	earlier	earlier run	see history	
 484	22.00000000210005	earlier	earlier run	see history	
-485	22.523093131832766	kernel	akibshaikh07/squares-in-squares-22-047288-contact-search	Apache 2.0 (Kaggle notebook default)	2026-12-26
+485	22.52309313183281	kernel	akibshaikh07/squares-in-squares-22-047288-contact-search	Apache 2.0 (Kaggle notebook default)	2026-12-26
 486	22.53553390808646	earlier	earlier run	see history	
 487	22.564657445672243	earlier	earlier run	see history	
 488	22.59001644138929	earlier	earlier run	see history	
 489	22.602285700313885	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-24
-490	22.636246954653092	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2027-01-02
+490	22.63624695465311	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2027-01-02
 491	22.66164786953711	earlier	earlier run	see history	
-492	22.69246352457008	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2027-01-02
+492	22.688589815014474	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 493	22.707106783357332	earlier	earlier run	see history	
 494	22.730791155477316	earlier	earlier run	see history	
-495	22.75536755891467	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2027-01-02
+495	22.755367558914735	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2027-01-02
 496	22.76449205389597	kernel	avazaku/square-packing-cut-45-keep-485	Apache 2.0 (Kaggle notebook default)	2026-12-23
 497	22.780287245792415	kernel	avazaku/squares-in-squares-contact-residual-search	Apache 2.0 (Kaggle notebook default)	2026-12-16
 498	22.7938631258846	earlier	earlier run	see history	
-499	22.81644587185646	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-22
-500	22.83837806256353	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-20
-501	22.854518140231292	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-25
-502	22.874368889466858	kernel	alexchilton/squares-101-the-starter-kit-37-100-downloads	Apache 2.0 (Kaggle notebook default)	2026-12-25
-503	22.893100396654862	kernel	alexchilton/squares-101-the-starter-kit-43-200-downloads	Apache 2.0 (Kaggle notebook default)	2027-01-01
+499	22.816226266115365	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+500	22.834883249005685	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
+501	22.85419374823862	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
+502	22.87134119436867	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
+503	22.89219841911118	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
 504	22.90866197734721	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-31
-505	22.928312300012408	kernel	alexchilton/squares-101-the-starter-kit-30-900-downloads	Apache 2.0 (Kaggle notebook default)	2026-12-13
-506	22.941939353077753	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-15
+505	22.926212382979084	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+506	22.941936296596595	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
 507	22.96023130454134	earlier	earlier run	see history	
-508	22.977033086831664	kernel	goodpjw2008/squares-in-squares-hopper-records-lb-22-04142	Apache 2.0 (Kaggle notebook default)	2027-01-01
+508	22.977014078025288	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
 509	22.98536865291618	kernel	akibshaikh07/squares-in-squares-22-054466-contact-search	Apache 2.0 (Kaggle notebook default)	2026-12-23
 510	22.99712744689537	kernel	alexchilton/squares-101-the-starter-kit-30-500-downloads	Apache 2.0 (Kaggle notebook default)	2026-12-12
 511	23.000000002200107	earlier	earlier run	see history	
-512	23.000000002203492	earlier	earlier run	see history	
-513	23.00000000220349	earlier	earlier run	see history	
+512	23.000000002203542	earlier	earlier run	see history	
+513	23.00000000220354	earlier	earlier run	see history	
 514	23.00000000220011	earlier	earlier run	see history	
-515	23.000000002203492	earlier	earlier run	see history	
+515	23.000000002203542	earlier	earlier run	see history	
 516	23.00000000220011	earlier	earlier run	see history	
 517	23.00000000220011	earlier	earlier run	see history	
-518	23.000000002203492	earlier	earlier run	see history	
-519	23.000000002203492	earlier	earlier run	see history	
+518	23.000000002203542	earlier	earlier run	see history	
+519	23.000000002203542	earlier	earlier run	see history	
 520	23.00000000220011	earlier	earlier run	see history	
 521	23.00000000220011	earlier	earlier run	see history	
 522	23.00000000220011	earlier	earlier run	see history	
 523	23.00000000220011	earlier	earlier run	see history	
 524	23.00000000220011	earlier	earlier run	see history	
-525	23.000000002203492	earlier	earlier run	see history	
+525	23.000000002203542	earlier	earlier run	see history	
 526	23.00000000220011	earlier	earlier run	see history	
-527	23.000000002203492	earlier	earlier run	see history	
+527	23.000000002203542	earlier	earlier run	see history	
 528	23.00000000220011	earlier	earlier run	see history	
 529	23.00000000220006	earlier	earlier run	see history	
 530	23.518345775700674	kernel	akibshaikh07/squares-in-squares-1-000-boxes-pictures-first	Apache 2.0 (Kaggle notebook default)	2026-12-28
 531	23.535533908186732	earlier	earlier run	see history	
 532	23.562384621862062	earlier	earlier run	see history	
-533	23.583382366161153	dataset	cosmorin/squares-in-squares-database	Attribution 4.0 International (CC BY 4.0)	2026-12-20
+533	23.583382366161178	dataset	cosmorin/squares-in-squares-database	Attribution 4.0 International (CC BY 4.0)	2026-12-20
 534	23.59604311889161	earlier	earlier run	see history	
-535	23.63407071727473	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-22
+535	23.634070716994582	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
 536	23.656524967625945	earlier	earlier run	see history	
-537	23.684143608627483	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-21
+537	23.682320987113762	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 538	23.70588235521187	earlier	earlier run	see history	
-539	23.72432627801347	kernel	avazaku/451-squares-why-lp-step-25-matters	Apache 2.0 (Kaggle notebook default)	2026-12-30
-540	23.747421804819062	kernel	avazaku/square-packing-cut-45-keep-485	Apache 2.0 (Kaggle notebook default)	2026-12-23
-541	23.761536403977402	earlier	earlier run	see history	
+539	23.72432618200355	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+540	23.742715133053224	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+541	23.758400367958004	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
 542	23.774567865291154	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-28
-543	23.787200922739167	earlier	earlier run	see history	
+543	23.78720014242452	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 544	23.794129547579196	kernel	cosmorin/how-to-use-squares-public-exact-list-x-neon	Apache 2.0 (Kaggle notebook default)	2026-12-17
-545	23.812764111740194	earlier	earlier run	see history	
-546	23.839576652952577	earlier	earlier run	see history	
+545	23.81276411174023	earlier	earlier run	see history	
+546	23.835362334300207	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 547	23.85498716902408	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-27
 548	23.870793245615218	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-22
-549	23.8895072368975	kernel	goodpjw2008/squares-in-squares-hopper-records-lb-22-06728	Apache 2.0 (Kaggle notebook default)	2026-12-18
+549	23.889507236897526	kernel	goodpjw2008/squares-in-squares-hopper-records-lb-22-06728	Apache 2.0 (Kaggle notebook default)	2026-12-18
 550	23.90401438351762	earlier	earlier run	see history	
-551	23.91907413105526	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-31
-552	23.939867894253275	earlier	earlier run	see history	
+551	23.919074083895907	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+552	23.939867894253297	earlier	earlier run	see history	
 553	23.957096288214927	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-26
 554	23.971092853132447	earlier	earlier run	see history	
-555	23.98377071656914	kernel	kalidenaiarys/square-in-squares-22-0551806325	Apache 2.0 (Kaggle notebook default)	2026-12-22
+555	23.98377071656917	kernel	kalidenaiarys/square-in-squares-22-0551806325	Apache 2.0 (Kaggle notebook default)	2026-12-22
 556	23.99191656664096	kernel	avazaku/squares-in-squares-contact-residual-search	Apache 2.0 (Kaggle notebook default)	2026-12-16
-557	24.000000002303956	earlier	earlier run	see history	
+557	24.00000000230401	earlier	earlier run	see history	
 558	24.000000002300066	earlier	earlier run	see history	
 559	24.000000002300062	earlier	earlier run	see history	
-560	24.000000002303953	earlier	earlier run	see history	
-561	24.000000002303953	earlier	earlier run	see history	
-562	24.000000002303956	earlier	earlier run	see history	
-563	24.000000002303956	earlier	earlier run	see history	
+560	24.000000002304006	earlier	earlier run	see history	
+561	24.000000002304006	earlier	earlier run	see history	
+562	24.00000000230401	earlier	earlier run	see history	
+563	24.000000002304006	earlier	earlier run	see history	
 564	24.000000002300112	earlier	earlier run	see history	
 565	24.000000002300062	earlier	earlier run	see history	
 566	24.000000002300112	earlier	earlier run	see history	
 567	24.000000002300062	earlier	earlier run	see history	
-568	24.000000002303956	earlier	earlier run	see history	
+568	24.00000000230401	earlier	earlier run	see history	
 569	24.00000000230012	earlier	earlier run	see history	
-570	24.00000000230395	earlier	earlier run	see history	
-571	24.000000002303953	earlier	earlier run	see history	
-572	24.000000002303494	earlier	earlier run	see history	
-573	24.000000002303494	earlier	earlier run	see history	
+570	24.000000002304006	earlier	earlier run	see history	
+571	24.000000002304006	earlier	earlier run	see history	
+572	24.000000002303544	earlier	earlier run	see history	
+573	24.000000002303544	earlier	earlier run	see history	
 574	24.000000002300112	earlier	earlier run	see history	
 575	24.000000002300105	earlier	earlier run	see history	
 576	24.000000002300062	earlier	earlier run	see history	
-577	24.5176494414347	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2027-01-02
-578	24.533037459927666	kernel	akibshaikh07/squares-in-squares-1-000-boxes-pictures-first	Apache 2.0 (Kaggle notebook default)	2026-12-30
+577	24.516073989060484	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+578	24.53297649961521	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 579	24.562332013247104	earlier	earlier run	see history	
 580	24.580898768232295	earlier	earlier run	see history	
 581	24.593774884145944	kernel	cosmorin/how-to-use-squares-public-exact-list-x-neon	Apache 2.0 (Kaggle notebook default)	2026-12-17
-582	24.622954793551294	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2027-01-01
-583	24.646769356356124	earlier	earlier run	see history	
+582	24.622150150806274	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
+583	24.646332662161285	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 584	24.676636300388243	earlier	earlier run	see history	
 585	24.6967789995589	kernel	alexchilton/fault-line-dp-basin-hopping-lb-22-2620	Apache 2.0 (Kaggle notebook default)	2026-12-31
-586	24.707106783557528	earlier	earlier run	see history	
-587	24.735616033158045	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-23
-588	24.748248971183465	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-31
+586	24.7065653281904	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+587	24.735616033158074	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-23
+588	24.74517738112588	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 589	24.76475683534605	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-18
 590	24.777095477282224	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-31
 591	24.78866328396591	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-28
 592	24.796759945192157	kernel	avazaku/squares-in-squares-contact-residual-search	Apache 2.0 (Kaggle notebook default)	2026-12-16
 593	24.81540755650341	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-22
-594	24.840872019674123	earlier	earlier run	see history	
+594	24.840832411506966	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 595	24.85519788518286	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-31
 596	24.86968287673875	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-17
-597	24.889968238722396	kernel	akibshaikh07/squares-in-squares-22-0644390-contact-search	Apache 2.0 (Kaggle notebook default)	2026-12-20
+597	24.889743300102758	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 598	24.900374353123258	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-22
 599	24.9166734722369	earlier	earlier run	see history	
 600	24.932171000818748	earlier	earlier run	see history	
-601	24.95105571608824	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-22
+601	24.948233262279494	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 602	24.96432431340858	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-26
-603	24.98096614681493	kernel	goodpjw2008/squares-in-squares-hopper-records-lb-22-04631	Apache 2.0 (Kaggle notebook default)	2026-12-27
+603	24.980966146814957	kernel	goodpjw2008/squares-in-squares-hopper-records-lb-22-04631	Apache 2.0 (Kaggle notebook default)	2026-12-27
 604	24.991015428154245	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2027-01-02
-605	24.999659988112228	kernel	avazaku/square-packing-when-the-first-lp-step-fails	Apache 2.0 (Kaggle notebook default)	2026-12-24
-606	25.000000002404086	earlier	earlier run	see history	
-607	25.000000002404086	earlier	earlier run	see history	
-608	25.000000002404086	earlier	earlier run	see history	
-609	25.000000002404086	earlier	earlier run	see history	
+605	24.999125938976313	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+606	25.000000002404143	earlier	earlier run	see history	
+607	25.000000002404143	earlier	earlier run	see history	
+608	25.000000002404143	earlier	earlier run	see history	
+609	25.000000002404143	earlier	earlier run	see history	
 610	25.00000000240012	earlier	earlier run	see history	
-611	25.000000002404086	earlier	earlier run	see history	
-612	25.000000002404086	earlier	earlier run	see history	
-613	25.000000002404086	earlier	earlier run	see history	
-614	25.000000002404086	earlier	earlier run	see history	
+611	25.00000000240414	earlier	earlier run	see history	
+612	25.00000000240414	earlier	earlier run	see history	
+613	25.000000002404143	earlier	earlier run	see history	
+614	25.000000002404143	earlier	earlier run	see history	
 615	25.00000000240012	earlier	earlier run	see history	
-616	25.000000002404086	earlier	earlier run	see history	
+616	25.000000002404143	earlier	earlier run	see history	
 617	25.00000000240012	earlier	earlier run	see history	
-618	25.000000002404086	earlier	earlier run	see history	
-619	25.000000002404086	earlier	earlier run	see history	
-620	25.000000002404086	earlier	earlier run	see history	
+618	25.000000002404143	earlier	earlier run	see history	
+619	25.000000002404143	earlier	earlier run	see history	
+620	25.000000002404143	earlier	earlier run	see history	
 621	25.000000002400117	earlier	earlier run	see history	
-622	25.000000002404086	earlier	earlier run	see history	
-623	25.000000002404086	earlier	earlier run	see history	
+622	25.00000000240414	earlier	earlier run	see history	
+623	25.000000002404143	earlier	earlier run	see history	
 624	25.000000002400117	earlier	earlier run	see history	
-625	25.000000002404086	earlier	earlier run	see history	
-626	25.511682416102214	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-28
-627	25.531674200961007	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2027-01-01
+625	25.000000002404143	earlier	earlier run	see history	
+626	25.511682416102254	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-28
+627	25.531061523024466	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 628	25.5355339083865	earlier	earlier run	see history	
 629	25.566006357445325	earlier	earlier run	see history	
 630	25.591378147957162	earlier	earlier run	see history	
 631	25.605454206623563	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-25
-632	25.637036927781054	kernel	leoprovorov/room-for-one-more-lb-22-04631	Apache 2.0 (Kaggle notebook default)	2026-12-27
+632	25.628607961000753	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 633	25.656854251943656	earlier	earlier run	see history	
 634	25.682335071928197	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2027-01-01
-635	25.699791302423193	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-25
-636	25.723523365200712	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-31
-637	25.740387025168616	kernel	akibshaikh07/squares-in-squares-1-000-boxes-pictures-first	Apache 2.0 (Kaggle notebook default)	2026-12-30
-638	25.75550823204898	kernel	goodpjw2008/squares-in-squares-hopper-records-lb-22-05078	Apache 2.0 (Kaggle notebook default)	2026-12-24
-639	25.770060717303217	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-19
-640	25.77905408308561	kernel	akibshaikh07/squares-in-squares-1-000-boxes-pictures-first	Apache 2.0 (Kaggle notebook default)	2026-12-30
-641	25.793895480781487	kernel	prvsiyan/a-square-deal-research-to-verified-packings	Apache 2.0 (Kaggle notebook default)	2026-12-13
+635	25.699791302423225	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-25
+636	25.71895850056135	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+637	25.73619602119286	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+638	25.749148585130648	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+639	25.766568652840707	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+640	25.779054083085633	kernel	akibshaikh07/squares-in-squares-1-000-boxes-pictures-first	Apache 2.0 (Kaggle notebook default)	2026-12-30
+641	25.79322114749378	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 642	25.806810839423225	kernel	jazivxt/boxed-in-sub	Apache 2.0 (Kaggle notebook default)	2027-01-01
-643	25.82475576975873	kernel	akibshaikh07/squares-in-squares-1-000-boxes-pictures-first	Apache 2.0 (Kaggle notebook default)	2027-01-01
+643	25.824755769758767	kernel	akibshaikh07/squares-in-squares-1-000-boxes-pictures-first	Apache 2.0 (Kaggle notebook default)	2027-01-01
 644	25.839971611140946	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-27
 645	25.855643952803646	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-22
 646	25.86823032517607	earlier	earlier run	see history	
-647	25.886279729310235	kernel	goodpjw2008/squares-in-squares-hopper-records-lb-22-04728	Apache 2.0 (Kaggle notebook default)	2026-12-26
+647	25.886271251463768	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 648	25.899637349793295	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-24
-649	25.910295919734775	earlier	earlier run	see history	
-650	25.92673629001205	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-22
+649	25.910295919734807	earlier	earlier run	see history	
+650	25.926418421627517	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 651	25.940987951041603	earlier	earlier run	see history	
-652	25.96079318013429	earlier	earlier run	see history	
+652	25.959996922131793	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
 653	25.973730681891055	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-26
 654	25.986104281775283	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-28
-655	25.997078761811252	kernel	akibshaikh07/squares-in-squares-1-000-boxes-pictures-first	Apache 2.0 (Kaggle notebook default)	2027-01-01
-656	26.000000002504333	earlier	earlier run	see history	
+655	25.995214828886077	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
+656	26.00000000250439	earlier	earlier run	see history	
 657	26.000000002500066	earlier	earlier run	see history	
-658	26.000000002504088	earlier	earlier run	see history	
-659	26.000000002504088	earlier	earlier run	see history	
-660	26.000000002504088	earlier	earlier run	see history	
-661	26.000000002504088	earlier	earlier run	see history	
-662	26.000000002504088	earlier	earlier run	see history	
-663	26.000000002504088	earlier	earlier run	see history	
-664	26.000000002504088	earlier	earlier run	see history	
+658	26.000000002504144	earlier	earlier run	see history	
+659	26.000000002504144	earlier	earlier run	see history	
+660	26.00000000250414	earlier	earlier run	see history	
+661	26.000000002504144	earlier	earlier run	see history	
+662	26.00000000250414	earlier	earlier run	see history	
+663	26.000000002504144	earlier	earlier run	see history	
+664	26.00000000250414	earlier	earlier run	see history	
 665	26.00000000250007	earlier	earlier run	see history	
 666	26.000000002500123	earlier	earlier run	see history	
-667	26.000000002504088	earlier	earlier run	see history	
-668	26.000000002504088	earlier	earlier run	see history	
-669	26.00000000250433	earlier	earlier run	see history	
-670	26.00000000250433	earlier	earlier run	see history	
-671	26.000000002504333	earlier	earlier run	see history	
-672	26.000000002504333	earlier	earlier run	see history	
-673	26.000000002504333	earlier	earlier run	see history	
+667	26.000000002504144	earlier	earlier run	see history	
+668	26.00000000250414	earlier	earlier run	see history	
+669	26.000000002504386	earlier	earlier run	see history	
+670	26.000000002504386	earlier	earlier run	see history	
+671	26.00000000250439	earlier	earlier run	see history	
+672	26.00000000250439	earlier	earlier run	see history	
+673	26.00000000250439	earlier	earlier run	see history	
 674	26.00000000250013	earlier	earlier run	see history	
 675	26.000000002500123	earlier	earlier run	see history	
 676	26.000000002500073	earlier	earlier run	see history	
-677	26.51168241620408	kernel	akibshaikh07/squares-in-squares-1-000-boxes-pictures-first	Apache 2.0 (Kaggle notebook default)	2026-12-28
-678	26.5238599530729	dataset	cosmorin/squares-in-squares-database	Attribution 4.0 International (CC BY 4.0)	2026-12-20
+677	26.509592052393508	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+678	26.523859953072957	dataset	cosmorin/squares-in-squares-database	Attribution 4.0 International (CC BY 4.0)	2026-12-20
 679	26.535533908486492	earlier	earlier run	see history	
 680	26.565624197260355	earlier	earlier run	see history	
 681	26.590016441789075	kernel	areebbb/squares-in-squares-mapping-the-packing-frontier	Apache 2.0 (Kaggle notebook default)	2026-12-13
-682	26.605454206724044	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-25
+682	26.605454206724062	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-25
 683	26.6295021788373	kernel	jazivxt/boxed-in-sub	Apache 2.0 (Kaggle notebook default)	2027-01-01
-684	26.640137274821594	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-22
-685	26.679359990739272	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2027-01-02
-686	26.686723573399668	kernel	goodpjw2008/squares-in-squares-hopper-records-lb-22-04142	Apache 2.0 (Kaggle notebook default)	2027-01-01
+684	26.640022848949656	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+685	26.679359990739314	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2027-01-02
+686	26.686002009670638	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 687	26.70483894065657	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-31
-688	26.724927580837004	kernel	alexchilton/fault-line-dp-basin-hopping-lb-22-2620	Apache 2.0 (Kaggle notebook default)	2026-12-31
-689	26.741916847954556	kernel	dennis6886/squares-in-squares-verified-packing-lab	Apache 2.0 (Kaggle notebook default)	2026-12-27
+688	26.724924296270153	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
+689	26.74068290266666	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 690	26.759112816244695	kernel	alexchilton/squares-101-the-starter-kit-43-200-downloads	Apache 2.0 (Kaggle notebook default)	2027-01-01
 691	26.773991767071045	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-27
 692	26.78024907203657	earlier	earlier run	see history	
 693	26.792544385945906	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-22
-694	26.811848071996714	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-31
+694	26.810819529274315	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 695	26.82378442199922	earlier	earlier run	see history	
 696	26.840764718504253	kernel	penguin069/squares-v27-verified-packings	Apache 2.0 (Kaggle notebook default)	2027-01-02
-697	26.85442967401502	dataset	goodpjw2008/squares-in-squares-union-register-packings	Attribution 4.0 International (CC BY 4.0)	2026-12-23
-698	26.87227752441857	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-15
+697	26.854429674015048	dataset	goodpjw2008/squares-in-squares-union-register-packings	Attribution 4.0 International (CC BY 4.0)	2026-12-23
+698	26.86784808244361	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 699	26.88434592162777	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-27
-700	26.89722128823752	earlier	earlier run	see history	
-701	26.911123818119922	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-22
-702	26.920341696746195	kernel	goodpjw2008/squares-in-squares-hopper-records-lb-22-04728	Apache 2.0 (Kaggle notebook default)	2026-12-26
+700	26.897052489526715	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+701	26.910417197284584	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
+702	26.920314207641717	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 703	26.934610911826127	kernel	akibshaikh07/squares-in-squares-22-060478-contact-search	Apache 2.0 (Kaggle notebook default)	2026-12-22
 704	26.954711876839035	kernel	akibshaikh07/squares-in-squares-22-047288-contact-search	Apache 2.0 (Kaggle notebook default)	2026-12-26
-705	26.96990022192319	kernel	avazaku/451-squares-why-lp-step-25-matters	Apache 2.0 (Kaggle notebook default)	2026-12-30
-706	26.98370515393343	kernel	jazivxt/boxed-in-sub	Apache 2.0 (Kaggle notebook default)	2027-01-01
+705	26.96990022192324	kernel	avazaku/451-squares-why-lp-step-25-matters	Apache 2.0 (Kaggle notebook default)	2026-12-30
+706	26.98370515393345	kernel	jazivxt/boxed-in-sub	Apache 2.0 (Kaggle notebook default)	2027-01-01
 707	26.99159896161834	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-23
 708	27.000000002600125	earlier	earlier run	see history	
-709	27.000000002604335	earlier	earlier run	see history	
-710	27.000000002604335	earlier	earlier run	see history	
+709	27.00000000260439	earlier	earlier run	see history	
+710	27.00000000260439	earlier	earlier run	see history	
 711	27.00000000260013	earlier	earlier run	see history	
 712	27.000000002600128	earlier	earlier run	see history	
-713	27.00000000260433	earlier	earlier run	see history	
-714	27.00000000260433	earlier	earlier run	see history	
+713	27.000000002604388	earlier	earlier run	see history	
+714	27.000000002604388	earlier	earlier run	see history	
 715	27.000000002600125	earlier	earlier run	see history	
 716	27.00000000260013	earlier	earlier run	see history	
-717	27.000000002604335	earlier	earlier run	see history	
-718	27.00000000260433	earlier	earlier run	see history	
+717	27.00000000260439	earlier	earlier run	see history	
+718	27.000000002604388	earlier	earlier run	see history	
 719	27.000000002600125	earlier	earlier run	see history	
-720	27.00000000260433	earlier	earlier run	see history	
-721	27.000000002604335	earlier	earlier run	see history	
-722	27.00000000260433	earlier	earlier run	see history	
+720	27.000000002604388	earlier	earlier run	see history	
+721	27.00000000260439	earlier	earlier run	see history	
+722	27.000000002604388	earlier	earlier run	see history	
 723	27.000000002600125	earlier	earlier run	see history	
-724	27.000000002604335	earlier	earlier run	see history	
-725	27.00000000260433	earlier	earlier run	see history	
-726	27.00000000260433	earlier	earlier run	see history	
-727	27.00000000260433	earlier	earlier run	see history	
+724	27.00000000260439	earlier	earlier run	see history	
+725	27.000000002604388	earlier	earlier run	see history	
+726	27.000000002604388	earlier	earlier run	see history	
+727	27.000000002604388	earlier	earlier run	see history	
 728	27.000000002600125	earlier	earlier run	see history	
-729	27.00000000260433	earlier	earlier run	see history	
-730	27.501086546007727	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2027-01-02
-731	27.52385095035398	dataset	cosmorin/squares-in-squares-database	Attribution 4.0 International (CC BY 4.0)	2026-12-20
+729	27.000000002604388	earlier	earlier run	see history	
+730	27.49847595219356	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+731	27.523850950354042	dataset	cosmorin/squares-in-squares-database	Attribution 4.0 International (CC BY 4.0)	2026-12-20
 732	27.535533908586594	earlier	earlier run	see history	
 733	27.5656241973604	earlier	earlier run	see history	
 734	27.590016441889475	earlier	earlier run	see history	
@@ -737,265 +737,265 @@ n	L	kind	source	license	since
 736	27.626691602364225	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-25
 737	27.638828571063378	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-22
 738	27.66549237006227	kernel	goodpjw2008/squares-in-squares-hopper-records-lb-22-05078	Apache 2.0 (Kaggle notebook default)	2026-12-24
-739	27.684143609027792	earlier	earlier run	see history	
-740	27.698094848708205	kernel	avazaku/square-packing-rotate-only-the-tilted-squares	Apache 2.0 (Kaggle notebook default)	2026-12-23
+739	27.678830642945186	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
+740	27.698094848708234	kernel	avazaku/square-packing-rotate-only-the-tilted-squares	Apache 2.0 (Kaggle notebook default)	2026-12-23
 741	27.705661840847732	kernel	alexchilton/squares-101-the-starter-kit-43-200-downloads	Apache 2.0 (Kaggle notebook default)	2027-01-01
-742	27.730657116833708	kernel	alexchilton/squares-101-the-starter-kit-43-200-downloads	Apache 2.0 (Kaggle notebook default)	2027-01-01
-743	27.748349620225426	kernel	dennis6886/squares-in-squares-verified-packing-lab	Apache 2.0 (Kaggle notebook default)	2026-12-27
+742	27.729829831597236	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+743	27.74834962022546	kernel	dennis6886/squares-in-squares-verified-packing-lab	Apache 2.0 (Kaggle notebook default)	2026-12-27
 744	27.757483418913715	earlier	earlier run	see history	
-745	27.77600803943238	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2027-01-02
+745	27.775476707541202	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 746	27.78182898820888	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-28
 747	27.793899265947786	kernel	akibshaikh07/squares-in-squares-22-061736-contact-search	Apache 2.0 (Kaggle notebook default)	2026-12-20
-748	27.81139698167327	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2027-01-02
+748	27.81139698167334	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2027-01-02
 749	27.825636323224398	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-19
-750	27.8373864479378	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-22
-751	27.856406327342505	kernel	akibshaikh07/squares-in-squares-1-000-boxes-pictures-first	Apache 2.0 (Kaggle notebook default)	2027-01-01
-752	27.871297442190297	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-30
-753	27.88427425354783	kernel	akibshaikh07/squares-in-squares-1-000-boxes-pictures-first	Apache 2.0 (Kaggle notebook default)	2026-12-31
-754	27.898800767509023	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2027-01-02
-755	27.907306472976376	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-24
-756	27.921027229848526	kernel	avazaku/977-squares-the-cost-of-fixing-overlaps	Apache 2.0 (Kaggle notebook default)	2026-12-26
-757	27.93177095708852	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-24
-758	27.94582309646716	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-31
+750	27.83738644672188	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+751	27.85342454331982	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+752	27.86771030675261	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+753	27.883765256880363	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
+754	27.893990404621697	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+755	27.907306472976405	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-24
+756	27.921027216070392	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
+757	27.93177095708855	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-24
+758	27.945791544378903	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
 759	27.964505471442337	kernel	akibshaikh07/squares-in-squares-1-000-boxes-pictures-first	Apache 2.0 (Kaggle notebook default)	2026-12-28
 760	27.97620980641307	earlier	earlier run	see history	
-761	27.98867235581193	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-24
-762	27.995584729283028	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-31
-763	28.000000002704468	earlier	earlier run	see history	
-764	28.000000002704468	earlier	earlier run	see history	
-765	28.00000000270459	earlier	earlier run	see history	
+761	27.98841083285331	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
+762	27.995547024938983	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+763	28.000000002704525	earlier	earlier run	see history	
+764	28.000000002704525	earlier	earlier run	see history	
+765	28.000000002704645	earlier	earlier run	see history	
 766	28.00000000270013	earlier	earlier run	see history	
 767	28.000000002700133	earlier	earlier run	see history	
-768	28.000000002704468	earlier	earlier run	see history	
-769	28.00000000270459	earlier	earlier run	see history	
-770	28.000000002704468	earlier	earlier run	see history	
-771	28.000000002704468	earlier	earlier run	see history	
-772	28.000000002704468	earlier	earlier run	see history	
-773	28.000000002704468	earlier	earlier run	see history	
-774	28.000000002704468	earlier	earlier run	see history	
+768	28.000000002704528	earlier	earlier run	see history	
+769	28.000000002704645	earlier	earlier run	see history	
+770	28.000000002704528	earlier	earlier run	see history	
+771	28.000000002704525	earlier	earlier run	see history	
+772	28.000000002704528	earlier	earlier run	see history	
+773	28.000000002704528	earlier	earlier run	see history	
+774	28.000000002704525	earlier	earlier run	see history	
 775	28.00000000270013	earlier	earlier run	see history	
-776	28.00000000270459	earlier	earlier run	see history	
-777	28.000000002704468	earlier	earlier run	see history	
-778	28.00000000270459	earlier	earlier run	see history	
-779	28.000000002704468	earlier	earlier run	see history	
-780	28.00000000270459	earlier	earlier run	see history	
-781	28.000000002704468	earlier	earlier run	see history	
-782	28.00000000270459	earlier	earlier run	see history	
+776	28.000000002704645	earlier	earlier run	see history	
+777	28.000000002704528	earlier	earlier run	see history	
+778	28.000000002704645	earlier	earlier run	see history	
+779	28.000000002704525	earlier	earlier run	see history	
+780	28.000000002704645	earlier	earlier run	see history	
+781	28.000000002704525	earlier	earlier run	see history	
+782	28.000000002704645	earlier	earlier run	see history	
 783	28.000000002700126	earlier	earlier run	see history	
 784	28.000000002700077	earlier	earlier run	see history	
-785	28.501086546108006	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2027-01-02
-786	28.51891907122073	kernel	akibshaikh07/squares-in-squares-1-000-boxes-pictures-first	Apache 2.0 (Kaggle notebook default)	2027-01-01
+785	28.50108654610806	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2027-01-02
+786	28.5175853972166	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
 787	28.535533908686556	earlier	earlier run	see history	
 788	28.563162502208048	earlier	earlier run	see history	
 789	28.583388865599265	dataset	cosmorin/squares-in-squares-database	Attribution 4.0 International (CC BY 4.0)	2026-12-20
-790	28.596043119393574	kernel	evgendvorkin/squares-in-squares-deep-eda-analogies	Apache 2.0 (Kaggle notebook default)	2026-12-13
+790	28.59604311939361	kernel	evgendvorkin/squares-in-squares-deep-eda-analogies	Apache 2.0 (Kaggle notebook default)	2026-12-13
 791	28.605884511227718	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-22
 792	28.62969297370212	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-22
 793	28.65142152911121	dataset	goodpjw2008/squares-in-squares-union-register-packings	Attribution 4.0 International (CC BY 4.0)	2026-12-23
-794	28.6699228671167	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-31
+794	28.666776970408847	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 795	28.6869267416594	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-30
-796	28.704863478149623	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2027-01-02
+796	28.698980158552487	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 797	28.728120905554043	earlier	earlier run	see history	
-798	28.736239560020405	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-21
+798	28.733910897948633	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
 799	28.74863187362594	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-31
 800	28.764486915963698	kernel	goodpjw2008/squares-in-squares-hopper-records-lb-22-04833	Apache 2.0 (Kaggle notebook default)	2026-12-25
 801	28.77893386605995	kernel	seddiktrk/squares-in-squares-best-packings	Apache 2.0 (Kaggle notebook default)	2026-12-27
 802	28.7879126066446	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-26
 803	28.79394344295113	kernel	kalidenaiarys/square-in-squares-22-0551806325	Apache 2.0 (Kaggle notebook default)	2026-12-22
 804	28.81006058813479	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-20
-805	28.829039897001543	kernel	avazaku/451-squares-why-lp-step-25-matters	Apache 2.0 (Kaggle notebook default)	2026-12-30
-806	28.840751511822457	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-25
+805	28.828932266150467	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+806	28.840751511822532	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-25
 807	28.85557106178149	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-17
-808	28.86807631633578	kernel	alexchilton/squares-101-the-starter-kit-38-700-downloads	Apache 2.0 (Kaggle notebook default)	2026-12-27
-809	28.88263272449691	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-29
+808	28.866755024363457	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
+809	28.88120117678984	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 810	28.891663649929008	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-25
-811	28.90745333145796	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-22
+811	28.90554870205397	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 812	28.917539689105688	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-23
 813	28.928744616461024	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-22
-814	28.94323397402196	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-23
+814	28.94215139385804	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 815	28.95675453683258	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-19
 816	28.972357760137314	kernel	akibshaikh07/squares-in-squares-1-000-boxes-pictures-first	Apache 2.0 (Kaggle notebook default)	2026-12-28
 817	28.98361475076283	kernel	akibshaikh07/squares-in-squares-22-054466-contact-search	Apache 2.0 (Kaggle notebook default)	2026-12-23
-818	28.993746808715734	kernel	penguin069/squares-v27-verified-packings	Apache 2.0 (Kaggle notebook default)	2027-01-02
+818	28.993746808715827	kernel	penguin069/squares-v27-verified-packings	Apache 2.0 (Kaggle notebook default)	2027-01-02
 819	28.999818588380126	kernel	akibshaikh07/squares-in-squares-22-046336-contact-search	Apache 2.0 (Kaggle notebook default)	2026-12-27
 820	29.000000002800135	earlier	earlier run	see history	
 821	29.000000002800135	earlier	earlier run	see history	
-822	29.000000002804864	earlier	earlier run	see history	
-823	29.000000002804864	earlier	earlier run	see history	
+822	29.000000002804924	earlier	earlier run	see history	
+823	29.000000002804924	earlier	earlier run	see history	
 824	29.000000002800135	earlier	earlier run	see history	
 825	29.00000000280014	earlier	earlier run	see history	
-826	29.00000000280486	earlier	earlier run	see history	
-827	29.00000000280486	earlier	earlier run	see history	
-828	29.00000000280486	earlier	earlier run	see history	
-829	29.00000000280486	earlier	earlier run	see history	
+826	29.000000002804924	earlier	earlier run	see history	
+827	29.000000002804924	earlier	earlier run	see history	
+828	29.000000002804924	earlier	earlier run	see history	
+829	29.000000002804924	earlier	earlier run	see history	
 830	29.00000000280014	earlier	earlier run	see history	
-831	29.00000000280486	earlier	earlier run	see history	
+831	29.000000002804924	earlier	earlier run	see history	
 832	29.00000000280014	earlier	earlier run	see history	
 833	29.00000000280014	earlier	earlier run	see history	
 834	29.00000000280014	earlier	earlier run	see history	
-835	29.00000000280486	earlier	earlier run	see history	
+835	29.000000002804924	earlier	earlier run	see history	
 836	29.00000000280014	earlier	earlier run	see history	
-837	29.00000000280486	earlier	earlier run	see history	
-838	29.000000002804864	earlier	earlier run	see history	
-839	29.00000000280486	earlier	earlier run	see history	
-840	29.00000000280486	earlier	earlier run	see history	
-841	29.00000000280513	earlier	earlier run	see history	
-842	29.50108654622931	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2027-01-02
-843	29.518479122821525	kernel	avazaku/square-packing-when-the-first-lp-step-fails	Apache 2.0 (Kaggle notebook default)	2026-12-24
+837	29.000000002804924	earlier	earlier run	see history	
+838	29.000000002804924	earlier	earlier run	see history	
+839	29.000000002804924	earlier	earlier run	see history	
+840	29.000000002804924	earlier	earlier run	see history	
+841	29.000000002805194	earlier	earlier run	see history	
+842	29.49534041395794	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+843	29.518479122821564	kernel	avazaku/square-packing-when-the-first-lp-step-fails	Apache 2.0 (Kaggle notebook default)	2026-12-24
 844	29.535533908786633	earlier	earlier run	see history	
 845	29.563086649490383	earlier	earlier run	see history	
-846	29.580898768732464	earlier	earlier run	see history	
-847	29.591769351292825	kernel	goodpjw2008/squares-in-squares-hopper-records-lb-22-06728	Apache 2.0 (Kaggle notebook default)	2026-12-18
-848	29.60588451132223	earlier	earlier run	see history	
-849	29.624805314904478	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-24
-850	29.636789317313408	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-22
+846	29.58024094898045	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
+847	29.59176935129289	kernel	goodpjw2008/squares-in-squares-hopper-records-lb-22-06728	Apache 2.0 (Kaggle notebook default)	2026-12-18
+848	29.60509995858373	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
+849	29.623947550733174	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
+850	29.635939742270235	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 851	29.660662313135887	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2027-01-02
-852	29.677233675496286	kernel	akibshaikh07/squares-in-squares-1-000-boxes-pictures-first	Apache 2.0 (Kaggle notebook default)	2026-12-28
-853	29.695496447038064	kernel	alexchilton/squares-101-the-starter-kit-38-700-downloads	Apache 2.0 (Kaggle notebook default)	2026-12-27
-854	29.705882355812086	earlier	earlier run	see history	
-855	29.728090810557212	kernel	akibshaikh07/squares-in-squares-22-047288-contact-search	Apache 2.0 (Kaggle notebook default)	2026-12-26
+852	29.672625776031982	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+853	29.687560327688587	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+854	29.70146478025457	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+855	29.7225737438117	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 856	29.74147991020338	kernel	akibshaikh07/squares-in-squares-1-000-boxes-pictures-first	Apache 2.0 (Kaggle notebook default)	2026-12-30
 857	29.750401639356948	kernel	akibshaikh07/squares-in-squares-22-046336-contact-search	Apache 2.0 (Kaggle notebook default)	2026-12-27
-858	29.768827595212084	kernel	akibshaikh07/squares-in-squares-1-000-boxes-pictures-first	Apache 2.0 (Kaggle notebook default)	2026-12-31
+858	29.765523472165313	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
 859	29.780018595798545	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-28
-860	29.78836905011366	kernel	avazaku/square-packing-cut-45-keep-485	Apache 2.0 (Kaggle notebook default)	2026-12-23
+860	29.788368981431645	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 861	29.79541463359005	kernel	akibshaikh07/squares-in-squares-22-054466-contact-search	Apache 2.0 (Kaggle notebook default)	2026-12-23
 862	29.8120864587641	kernel	akibshaikh07/squares-in-squares-22-054466-contact-search	Apache 2.0 (Kaggle notebook default)	2026-12-23
-863	29.8303331157428	kernel	akibshaikh07/squares-in-squares-22-060513-contact-search	Apache 2.0 (Kaggle notebook default)	2026-12-21
-864	29.841196987610278	kernel	alexchilton/squares-101-the-starter-kit-35-800-downloads	Apache 2.0 (Kaggle notebook default)	2026-12-23
+863	29.829749840529434	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+864	29.84096753717257	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 865	29.85405375530414	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-25
-866	29.866004552355626	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-27
-867	29.880253752927363	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-27
-868	29.890818812345746	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-25
-869	29.90433975091536	earlier	earlier run	see history	
-870	29.914377531134264	kernel	avazaku/square-packing-when-the-first-lp-step-fails	Apache 2.0 (Kaggle notebook default)	2026-12-24
-871	29.925376083564267	kernel	akibshaikh07/squares-in-squares-22-047288-contact-search	Apache 2.0 (Kaggle notebook default)	2026-12-26
+866	29.865244833330557	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+867	29.879335638255544	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+868	29.890756076305223	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
+869	29.903899755950583	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+870	29.91434632625642	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+871	29.925376083022933	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 872	29.936306434006298	earlier	earlier run	see history	
-873	29.95174816853054	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-19
-874	29.967926344949444	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-31
-875	29.980857124502492	earlier	earlier run	see history	
+873	29.951282943687275	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+874	29.96547870910124	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
+875	29.977556284848873	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 876	29.989254465525015	kernel	avazaku/squares-in-squares-contact-residual-search	Apache 2.0 (Kaggle notebook default)	2026-12-16
-877	29.9984401247429	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-31
-878	30.00000000290454	earlier	earlier run	see history	
-879	30.00000000290454	earlier	earlier run	see history	
-880	30.000000002904535	earlier	earlier run	see history	
-881	30.000000002904535	earlier	earlier run	see history	
-882	30.00000000290513	earlier	earlier run	see history	
-883	30.00000000290513	earlier	earlier run	see history	
+877	29.997327005463454	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+878	30.000000002904606	earlier	earlier run	see history	
+879	30.000000002904606	earlier	earlier run	see history	
+880	30.0000000029046	earlier	earlier run	see history	
+881	30.0000000029046	earlier	earlier run	see history	
+882	30.000000002905193	earlier	earlier run	see history	
+883	30.000000002905193	earlier	earlier run	see history	
 884	30.000000002900144	earlier	earlier run	see history	
-885	30.00000000290513	earlier	earlier run	see history	
+885	30.000000002905193	earlier	earlier run	see history	
 886	30.000000002900144	earlier	earlier run	see history	
-887	30.00000000290513	earlier	earlier run	see history	
+887	30.000000002905193	earlier	earlier run	see history	
 888	30.00000000290014	earlier	earlier run	see history	
-889	30.000000002905132	earlier	earlier run	see history	
-890	30.00000000290513	earlier	earlier run	see history	
-891	30.00000000290513	earlier	earlier run	see history	
-892	30.000000002905132	earlier	earlier run	see history	
+889	30.000000002905196	earlier	earlier run	see history	
+890	30.000000002905193	earlier	earlier run	see history	
+891	30.000000002905193	earlier	earlier run	see history	
+892	30.000000002905196	earlier	earlier run	see history	
 893	30.000000002900144	earlier	earlier run	see history	
 894	30.000000002900144	earlier	earlier run	see history	
-895	30.00000000290513	earlier	earlier run	see history	
-896	30.00000000290513	earlier	earlier run	see history	
+895	30.000000002905193	earlier	earlier run	see history	
+896	30.000000002905193	earlier	earlier run	see history	
 897	30.000000002900144	earlier	earlier run	see history	
-898	30.000000002905132	earlier	earlier run	see history	
+898	30.000000002905196	earlier	earlier run	see history	
 899	30.000000002900137	earlier	earlier run	see history	
 900	30.000000002900137	earlier	earlier run	see history	
-901	30.496245918209148	kernel	jazivxt/boxed-in-sub	Apache 2.0 (Kaggle notebook default)	2027-01-01
+901	30.49316609816426	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 902	30.51407877701348	kernel	cosmorin/how-to-use-squares-public-exact-list-x-neon	Apache 2.0 (Kaggle notebook default)	2026-12-17
 903	30.5307413048047	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2027-01-02
-904	30.548913046875384	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2027-01-02
+904	30.54891304687542	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2027-01-02
 905	30.566822493577803	earlier	earlier run	see history	
-906	30.591378148457675	earlier	earlier run	see history	
-907	30.59880163092146	kernel	goodpjw2008/squares-in-squares-hopper-records-lb-22-06728	Apache 2.0 (Kaggle notebook default)	2026-12-18
+906	30.58633623866652	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+907	30.59880163092153	kernel	goodpjw2008/squares-in-squares-hopper-records-lb-22-06728	Apache 2.0 (Kaggle notebook default)	2026-12-18
 908	30.605884511439946	earlier	earlier run	see history	
-909	30.634149693632835	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-31
-910	30.648201887086692	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-24
-911	30.661172101028097	kernel	avazaku/451-squares-why-lp-step-25-matters	Apache 2.0 (Kaggle notebook default)	2026-12-30
-912	30.684298808205185	kernel	akibshaikh07/squares-in-squares-1-000-boxes-pictures-first	Apache 2.0 (Kaggle notebook default)	2026-12-28
-913	30.695165242970923	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-31
-914	30.71872691650783	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2027-01-01
-915	30.73041038464624	kernel	jazivxt/boxed-in-sub	Apache 2.0 (Kaggle notebook default)	2027-01-01
-916	30.745134279850607	kernel	akibshaikh07/squares-in-squares-22-047288-contact-search	Apache 2.0 (Kaggle notebook default)	2026-12-26
-917	30.75487386041989	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2027-01-02
-918	30.766383738487534	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-25
-919	30.780689569195694	kernel	alexchilton/fault-line-dp-basin-hopping-lb-22-2620	Apache 2.0 (Kaggle notebook default)	2026-12-31
+909	30.63188863601676	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+910	30.645954236140057	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+911	30.6609125644113	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
+912	30.684298808205256	kernel	akibshaikh07/squares-in-squares-1-000-boxes-pictures-first	Apache 2.0 (Kaggle notebook default)	2026-12-28
+913	30.694590609791224	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
+914	30.71790884363271	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+915	30.72651717317943	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
+916	30.740048398330607	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+917	30.751501506399162	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+918	30.76638359952652	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+919	30.780689569195715	kernel	alexchilton/fault-line-dp-basin-hopping-lb-22-2620	Apache 2.0 (Kaggle notebook default)	2026-12-31
 920	30.792516287477138	kernel	avazaku/where-square-packings-get-stuck-contact-restarts	Apache 2.0 (Kaggle notebook default)	2026-12-21
-921	30.803800123426303	kernel	jazivxt/boxed-in-sub	Apache 2.0 (Kaggle notebook default)	2027-01-01
-922	30.821298239221683	earlier	earlier run	see history	
-923	30.829071772469685	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-23
-924	30.841618471913886	kernel	akibshaikh07/squares-in-squares-22-054466-contact-search	Apache 2.0 (Kaggle notebook default)	2026-12-23
+921	30.803800123426328	kernel	jazivxt/boxed-in-sub	Apache 2.0 (Kaggle notebook default)	2027-01-01
+922	30.820431154797376	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
+923	30.829071772469717	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-23
+924	30.841618471913918	kernel	akibshaikh07/squares-in-squares-22-054466-contact-search	Apache 2.0 (Kaggle notebook default)	2026-12-23
 925	30.854303996115554	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-22
-926	30.86384777143596	earlier	earlier run	see history	
-927	30.878847258201542	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2027-01-02
-928	30.889984331887156	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-15
+926	30.863312869682872	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+927	30.877440205046234	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+928	30.889321859389256	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 929	30.900110763225264	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-24
-930	30.91269111606797	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-17
-931	30.92110320017496	kernel	penguin069/squares-v27-verified-packings	Apache 2.0 (Kaggle notebook default)	2026-12-26
+930	30.912687515779457	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
+931	30.92110319500008	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 932	30.93244767094643	kernel	akibshaikh07/squares-in-squares-22-054466-contact-search	Apache 2.0 (Kaggle notebook default)	2026-12-23
 933	30.943757719323536	earlier	earlier run	see history	
-934	30.957739282027873	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-19
+934	30.9577392820279	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-19
 935	30.97430848046492	earlier	earlier run	see history	
 936	30.985264205149683	earlier	earlier run	see history	
 937	30.99310815581617	kernel	avazaku/squares-in-squares-contact-residual-search	Apache 2.0 (Kaggle notebook default)	2026-12-16
 938	31.000000003000146	earlier	earlier run	see history	
-939	31.000000003004654	earlier	earlier run	see history	
-940	31.00000000300465	earlier	earlier run	see history	
+939	31.000000003004722	earlier	earlier run	see history	
+940	31.000000003004722	earlier	earlier run	see history	
 941	31.00000000300015	earlier	earlier run	see history	
 942	31.00000000300015	earlier	earlier run	see history	
-943	31.00000000300465	earlier	earlier run	see history	
+943	31.000000003004722	earlier	earlier run	see history	
 944	31.00000000300015	earlier	earlier run	see history	
 945	31.00000000300015	earlier	earlier run	see history	
 946	31.00000000300015	earlier	earlier run	see history	
-947	31.000000003004658	earlier	earlier run	see history	
-948	31.000000003004654	earlier	earlier run	see history	
-949	31.000000003004658	earlier	earlier run	see history	
-950	31.000000003004658	earlier	earlier run	see history	
-951	31.000000003004654	earlier	earlier run	see history	
-952	31.000000003004658	earlier	earlier run	see history	
-953	31.000000003004658	earlier	earlier run	see history	
-954	31.000000003004654	earlier	earlier run	see history	
+947	31.00000000300473	earlier	earlier run	see history	
+948	31.000000003004722	earlier	earlier run	see history	
+949	31.000000003004725	earlier	earlier run	see history	
+950	31.000000003004725	earlier	earlier run	see history	
+951	31.000000003004722	earlier	earlier run	see history	
+952	31.00000000300473	earlier	earlier run	see history	
+953	31.000000003004725	earlier	earlier run	see history	
+954	31.000000003004722	earlier	earlier run	see history	
 955	31.00000000300015	earlier	earlier run	see history	
-956	31.000000003004654	earlier	earlier run	see history	
+956	31.000000003004722	earlier	earlier run	see history	
 957	31.00000000300015	earlier	earlier run	see history	
-958	31.000000003004654	earlier	earlier run	see history	
-959	31.000000003004658	earlier	earlier run	see history	
-960	31.000000003004654	earlier	earlier run	see history	
-961	31.000000003004654	earlier	earlier run	see history	
-962	31.489946224851757	kernel	alexchilton/fault-line-dp-basin-hopping-lb-22-2620	Apache 2.0 (Kaggle notebook default)	2026-12-31
-963	31.514078777113646	kernel	cosmorin/how-to-use-squares-public-exact-list-x-neon	Apache 2.0 (Kaggle notebook default)	2026-12-17
-964	31.522833199027673	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2027-01-01
-965	31.546630645936478	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2027-01-02
-966	31.562497137434136	kernel	akibshaikh07/squares-in-squares-1-000-boxes-pictures-first	Apache 2.0 (Kaggle notebook default)	2026-12-29
-967	31.590016442289983	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-22
-968	31.598801631021647	kernel	goodpjw2008/squares-in-squares-hopper-records-lb-22-06728	Apache 2.0 (Kaggle notebook default)	2026-12-18
-969	31.605884511549682	earlier	earlier run	see history	
+958	31.000000003004722	earlier	earlier run	see history	
+959	31.000000003004725	earlier	earlier run	see history	
+960	31.000000003004722	earlier	earlier run	see history	
+961	31.000000003004722	earlier	earlier run	see history	
+962	31.489946224851785	kernel	alexchilton/fault-line-dp-basin-hopping-lb-22-2620	Apache 2.0 (Kaggle notebook default)	2026-12-31
+963	31.511764498836946	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+964	31.52279119173268	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+965	31.543915363593776	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+966	31.561881092081535	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+967	31.58579584285932	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+968	31.598801631021715	kernel	goodpjw2008/squares-in-squares-hopper-records-lb-22-06728	Apache 2.0 (Kaggle notebook default)	2026-12-18
+969	31.605414203202304	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 970	31.629692974001916	kernel	akibshaikh07/squares-in-squares-1-000-boxes-pictures-first	Apache 2.0 (Kaggle notebook default)	2026-12-30
-971	31.63678931751345	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-22
+971	31.6367891290938	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 972	31.651400929105385	earlier	earlier run	see history	
-973	31.66663834690773	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-24
-974	31.688379913057204	kernel	akibshaikh07/squares-in-squares-22-060513-contact-search	Apache 2.0 (Kaggle notebook default)	2026-12-21
-975	31.701723301824046	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-25
-976	31.71618860123028	kernel	akibshaikh07/squares-in-squares-1-000-boxes-pictures-first	Apache 2.0 (Kaggle notebook default)	2026-12-29
-977	31.734754481160543	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2027-01-02
-978	31.743518850611988	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-31
-979	31.764663413875233	earlier	earlier run	see history	
-980	31.77053497011647	kernel	akibshaikh07/squares-in-squares-22-064597-contact-search	Apache 2.0 (Kaggle notebook default)	2026-12-20
+973	31.666638212608085	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+974	31.686268852798833	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+975	31.69959043969704	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+976	31.716107010298774	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+977	31.729583785859884	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+978	31.741452476931315	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+979	31.764424932383335	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+980	31.769980460412917	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 981	31.781027070880544	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-23
-982	31.793106499249124	kernel	akibshaikh07/squares-in-squares-22-061736-contact-search	Apache 2.0 (Kaggle notebook default)	2026-12-20
-983	31.808380904815422	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2027-01-02
+982	31.793106499249152	kernel	akibshaikh07/squares-in-squares-22-061736-contact-search	Apache 2.0 (Kaggle notebook default)	2026-12-20
+983	31.806871590448914	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 984	31.820292864882077	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-28
-985	31.831586281727485	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-27
-986	31.84108214109504	kernel	alexchilton/fault-line-dp-basin-hopping-lb-22-2620	Apache 2.0 (Kaggle notebook default)	2026-12-31
-987	31.854459282935792	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-29
-988	31.864363318546886	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-15
+985	31.831454039023367	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
+986	31.841052867369868	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
+987	31.852988353140113	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
+988	31.86361929455182	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
 989	31.874981883833378	kernel	goodpjw2008/squares-in-squares-hopper-records-lb-22-05023	Apache 2.0 (Kaggle notebook default)	2026-12-25
-990	31.88864215498966	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-30
-991	31.89851372857002	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-21
+990	31.884488066498854	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
+991	31.897944962568058	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 992	31.909461734664283	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-24
 993	31.919167455946663	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-30
 994	31.928349515350558	earlier	earlier run	see history	
 995	31.940364284615754	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-31
-996	31.95332299504588	earlier	earlier run	see history	
+996	31.95288159022526	file	v206-verified-goodpjw2008.csv	unknown	2027-01-02
 997	31.963122433085086	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-19
-998	31.98170171896561	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-22
-999	31.992422617013442	kernel	goodpjw2008/squares-in-squares-hopper-records-lb-22-04833	Apache 2.0 (Kaggle notebook default)	2026-12-25
+998	31.981701718965667	kernel	alessandrodaldossi/a-few-hints-from-1000-square-packings	Apache 2.0 (Kaggle notebook default)	2026-12-22
+999	31.99164965913489	file	v206-verified-alessandrodaldossi.csv	unknown	2027-01-02
 1000	31.996790891966675	kernel	avazaku/squares-in-squares-contact-residual-search	Apache 2.0 (Kaggle notebook default)	2026-12-16
